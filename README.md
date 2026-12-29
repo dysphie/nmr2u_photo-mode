@@ -8,11 +8,11 @@ A No More Room in Hell 2 mod that pauses the game, hides the HUD and lets you fl
 ## Installing
 
 1. Get [Unchained](https://github.com/dysphie/nmrih2_unchained) if you don't have it
-2. Download `photo-mode.zip` from the [latest release](https://github.com/dysphie/nmr2u_photo-mode/releases/latest). Don't unpack it
+2. Download `photo-mode.zip` from the [latest release](https://github.com/dysphie/nmr2u_photo-mode/releases/latest) and leave it zipped
 3. In the game, go to **MODS > ADD MOD**, pick `photo-mode.zip`, press **INSTALL**
 4. Tick **Photo Mode**
 
-Updating is the same thing with a newer zip, and your settings stay. To get rid of it, select it in **MODS** and press **REMOVE**.
+To update, do the same with the newer zip. Your settings stay. To remove it, select it in **MODS** and press **REMOVE**.
 
 
 ## Playing
@@ -37,15 +37,15 @@ The rest is in the menu:
 - Effects: vignette, grain
 - Scene: pause, show or hide yourself and the zombies
 
-Aperture is the blur. It focuses on whatever is in the middle of the picture until you click somewhere or set a distance. All the way left is auto again.
+Aperture controls the blur. The focus stays on whatever is in the middle of the picture until you click somewhere or set a distance. Drag the distance all the way left to go back to auto.
 
-It doesn't take the picture for you. Use F12 in Steam or whatever you normally use.
+It doesn't take the picture for you, so use F12 in Steam or whatever you normally use.
 
-Works in games you host. If somebody else is in there with you, you still get the camera but the game doesn't pause.
+It works in games you host. If somebody else is playing with you, you still get the camera but the game doesn't pause.
 
 Camera speed, mouse speed and pausing are in the mod's settings.
 
 
 ## License
 
-Do whatever you want as long as you don't make money from it. Long version in [LICENSE](LICENSE).
+Do whatever you want with it as long as you don't make money from it. The long version is in [LICENSE](LICENSE).
