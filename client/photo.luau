@@ -520,13 +520,13 @@ local function Focus()
 end
 On("frame", function()
     local p = GetLocalPlayer()
-    if not s or not p then
+    local pc = s and p and p:GetController()
+    if not pc then
         return
     end
     local now = GetTime()
     local dt = math.clamp(now - s.last, 0, 0.1)
     s.last = now
-    local pc = p:GetController()
     local m = pc:Call("GetInputMouseDelta")
     local mouse = GetSetting("MouseSpeed") or 1
     local looking = IsKeyDown("RightMouseButton")
